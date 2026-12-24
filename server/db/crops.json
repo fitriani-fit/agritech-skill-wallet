@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Rice",
+    "type": "cereal",
+    "durationDays": 115,
+    "plantingGuide": "Raise seedlings in a nursery for 18-21 days, then transplant 2-3 seedlings per hill at 25x25 cm spacing. Keep 2-5 cm of water after transplanting.",
+    "care": "Apply fertilizer in 2-3 splits. Keep the field weed-free for the first 6 weeks. Drain the field about 10 days before harvest.",
+    "pests": ["Brown planthopper", "Stem borer", "Rice blast", "Rats"],
+    "inputsPerHa": { "seedKg": 25, "ureaKg": 250, "spKg": 100, "kclKg": 75 }
+  },
+  {
+    "name": "Maize",
+    "type": "cereal",
+    "durationDays": 105,
+    "plantingGuide": "Sow 1-2 seeds per hole at 75x25 cm spacing, 3-5 cm deep. Thin to one plant per hole after 10 days.",
+    "care": "Weed at 2-3 weeks and earth up at 4-5 weeks. Apply nitrogen in two splits, the second at about 30 days.",
+    "pests": ["Fall armyworm", "Corn borer", "Downy mildew"],
+    "inputsPerHa": { "seedKg": 20, "ureaKg": 300, "spKg": 100, "kclKg": 100 }
+  },
+  {
+    "name": "Soybean",
+    "type": "legume",
+    "durationDays": 85,
+    "plantingGuide": "Sow 2-3 seeds per hole at 40x15 cm spacing, 2-3 cm deep. Needs well-drained soil.",
+    "care": "Weed at 2 and 5 weeks. Legumes fix nitrogen, so only a small starter dose of urea is used.",
+    "pests": ["Pod borer", "Leaf-eating caterpillar", "Stink bug"],
+    "inputsPerHa": { "seedKg": 40, "ureaKg": 50, "spKg": 100, "kclKg": 100 }
+  },
+  {
+    "name": "Tomato",
+    "type": "vegetable",
+    "durationDays": 100,
+    "plantingGuide": "Transplant 3-4 week old seedlings at 60x50 cm spacing. Stake the plants early.",
+    "care": "Water regularly and evenly. Remove side shoots, mulch to reduce weeds, and fertilize in 3 splits.",
+    "pests": ["Whitefly", "Fruit borer", "Late blight", "Bacterial wilt"],
+    "inputsPerHa": { "seedKg": 0.2, "ureaKg": 200, "spKg": 150, "kclKg": 150 }
+  },
+  {
+    "name": "Chili",
+    "type": "vegetable",
+    "durationDays": 120,
+    "plantingGuide": "Transplant 4-5 week old seedlings at 60x50 cm spacing on raised beds.",
+    "care": "Mulch, stake and water regularly. Fertilize every 2-3 weeks. Harvest ripe fruit repeatedly.",
+    "pests": ["Thrips", "Aphids", "Anthracnose", "Fruit fly"],
+    "inputsPerHa": { "seedKg": 0.3, "ureaKg": 200, "spKg": 150, "kclKg": 150 }
+  },
+  {
+    "name": "Potato",
+    "type": "vegetable",
+    "durationDays": 105,
+    "plantingGuide": "Plant sprouted seed tubers 5-10 cm deep at 70x30 cm spacing in cool highland areas.",
+    "care": "Earth up twice to cover tubers. Avoid waterlogging. Stop watering shortly before harvest.",
+    "pests": ["Late blight", "Potato tuber moth", "Cyst nematode"],
+    "inputsPerHa": { "seedKg": 1500, "ureaKg": 200, "spKg": 200, "kclKg": 150 }
+  },
+  {
+    "name": "Wheat",
+    "type": "cereal",
+    "durationDays": 120,
+    "plantingGuide": "Broadcast or drill seed in rows 20 cm apart at 3-5 cm depth in cool, well-drained soil.",
+    "care": "Apply nitrogen in two splits. Control weeds in the first 6 weeks. Harvest when grains are hard and straw is golden.",
+    "pests": ["Rust", "Aphids", "Armyworm"],
+    "inputsPerHa": { "seedKg": 120, "ureaKg": 200, "spKg": 100, "kclKg": 50 }
+  },
+  {
+    "name": "Shallot",
+    "type": "vegetable",
+    "durationDays": 65,
+    "plantingGuide": "Plant bulbs 2-3 cm deep at 15x20 cm spacing on raised beds with good drainage.",
+    "care": "Water lightly and often. Keep weed-free. Reduce water two weeks before harvest.",
+    "pests": ["Armyworm", "Purple blotch", "Leaf miner"],
+    "inputsPerHa": { "seedKg": 1000, "ureaKg": 150, "spKg": 150, "kclKg": 100 }
+  }
+]
