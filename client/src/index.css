@@ -26,3 +26,20 @@ body { background: #f6f8f5; color: #222; }
 .progress-bar { background-color: var(--agri-green); }
 .auth-card { max-width: 440px; margin: 2rem auto; }
 .btn-agri:disabled, .btn-agri.disabled { background: #a5c9a7; border-color: #a5c9a7; color: #fff; }
+
+/* Calculator receipt: invisible on screen, the only thing printed */
+.receipt { display: none; }
+@media print {
+  body * { visibility: hidden; }
+  .receipt, .receipt * { visibility: visible; }
+  .receipt { display: block; position: absolute; left: 0; top: 0; width: 100%; max-width: 480px; padding: 24px; font-family: "Courier New", monospace; color: #000; }
+  .receipt-head { text-align: center; border-bottom: 2px dashed #000; padding-bottom: 8px; margin-bottom: 12px; }
+  .receipt-head h2 { margin: 0; font-size: 22px; }
+  .receipt table { width: 100%; border-collapse: collapse; margin-bottom: 12px; }
+  .receipt-meta td { padding: 2px 0; }
+  .receipt-meta td:first-child { width: 38%; color: #333; }
+  .receipt-items th, .receipt-items td { padding: 4px 0; border-bottom: 1px dotted #000; text-align: left; }
+  .receipt-items th:last-child, .receipt-items td:last-child { text-align: right; }
+  .receipt-note { font-size: 12px; }
+  .receipt-foot { font-size: 11px; text-align: center; border-top: 2px dashed #000; padding-top: 8px; margin-top: 12px; }
+}
