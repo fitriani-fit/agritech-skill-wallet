@@ -18,7 +18,9 @@ debtSchema.virtual("remaining").get(function () {
   return Math.max(this.amount - this.paid, 0);
 });
 debtSchema.virtual("overdue").get(function () {
-  return this.status === "open" && this.dueDate < new Date();
+  // A debt is overdue only after its whole due day has passed (due today is still open)
+  const DAY = 24 * 60 * 60 * 1000;
+  return this.status === "open" && this.dueDate.getTime() + DAY <= Date.now();
 });
 
 module.exports = mongoose.model("Debt", debtSchema);
